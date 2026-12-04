@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.venv-video/
+venv/
+demo/slides/seg*.mp4
+reports/*.md
+reports/*.json
+!reports/.gitkeep
+.DS_Store
