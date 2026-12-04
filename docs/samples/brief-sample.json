@@ -1,0 +1,659 @@
+{
+  "generated_at": "2026-12-04T05:58:24.227151+00:00",
+  "counts": {
+    "PASS": 5,
+    "CAUTION": 5,
+    "AVOID": 0
+  },
+  "results": [
+    {
+      "token": {
+        "name": "CODEMTC",
+        "symbol": null,
+        "mint": "BZaqdCVWvihaZqNLLka88ovz7QZfJyysXk2Fy1Qvpump"
+      },
+      "verdict": "PASS",
+      "score": 25,
+      "figures": {
+        "price_usd": 1.87231414482844e-06,
+        "price_change_24h_pct": 0.0,
+        "liquidity_usd": 1482.6389,
+        "fdv_usd": 1872.314145,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.7648735833333333
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_10k",
+          "points": 15,
+          "detail": "Liquidity only $1,483.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 2 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:22.006537+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 1.87231414482844e-06,
+        "liquidity_usd": 1482.6389,
+        "fdv_usd": 1872.314145,
+        "market_cap_usd": null,
+        "price_change_24h_pct": 0.0,
+        "pool_age_minutes": 1.7648735833333333,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "MCH",
+        "symbol": null,
+        "mint": "EkX4rDnEop8ekQNv7CGmtjZHLisoqPdZa4aEcM8Upump"
+      },
+      "verdict": "PASS",
+      "score": 25,
+      "figures": {
+        "price_usd": 3.6956798937341208e-06,
+        "price_change_24h_pct": 93.212,
+        "liquidity_usd": 2836.8484,
+        "fdv_usd": 7391.359788,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.5661256333333333
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_10k",
+          "points": 15,
+          "detail": "Liquidity only $2,837.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 2 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:21.079738+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 3.6956798937341208e-06,
+        "liquidity_usd": 2836.8484,
+        "fdv_usd": 7391.359788,
+        "market_cap_usd": null,
+        "price_change_24h_pct": 93.212,
+        "pool_age_minutes": 1.5661256333333333,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "SLY",
+        "symbol": null,
+        "mint": "2BsfrJk1q8dkkWdYt24kGVjzy7CCpW31waPkAFCQpump"
+      },
+      "verdict": "PASS",
+      "score": 25,
+      "figures": {
+        "price_usd": 2.678217380706797e-06,
+        "price_change_24h_pct": 42.563,
+        "liquidity_usd": 2114.8224,
+        "fdv_usd": 5356.434762,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.9960573666666666
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_10k",
+          "points": 15,
+          "detail": "Liquidity only $2,115.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 2 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:23.876608+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 2.678217380706797e-06,
+        "liquidity_usd": 2114.8224,
+        "fdv_usd": 5356.434762,
+        "market_cap_usd": null,
+        "price_change_24h_pct": 42.563,
+        "pool_age_minutes": 1.9960573666666666,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "Samsung",
+        "symbol": null,
+        "mint": "dc95oqwyurXv4K5C5VYcQupdEWYSutkSsazvoGmpump"
+      },
+      "verdict": "PASS",
+      "score": 25,
+      "figures": {
+        "price_usd": 2.230777221191434e-06,
+        "price_change_24h_pct": 9.824,
+        "liquidity_usd": 1748.4745,
+        "fdv_usd": 2230.777221,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.8226148500000001
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_10k",
+          "points": 15,
+          "detail": "Liquidity only $1,748.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 2 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:22.470232+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 2.230777221191434e-06,
+        "liquidity_usd": 1748.4745,
+        "fdv_usd": 2230.777221,
+        "market_cap_usd": null,
+        "price_change_24h_pct": 9.824,
+        "pool_age_minutes": 1.8226148500000001,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "sol",
+        "symbol": null,
+        "mint": "HfroeeaGSkm2m67ugGR9aZtyBigMhyLJwpSubYLCpump"
+      },
+      "verdict": "PASS",
+      "score": 25,
+      "figures": {
+        "price_usd": 4.970448124025515e-06,
+        "price_change_24h_pct": 163.37,
+        "liquidity_usd": 3912.8281,
+        "fdv_usd": 9940.896248,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.1571775166666667
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_10k",
+          "points": 15,
+          "detail": "Liquidity only $3,913.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 1 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:19.222818+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 4.970448124025515e-06,
+        "liquidity_usd": 3912.8281,
+        "fdv_usd": 9940.896248,
+        "market_cap_usd": null,
+        "price_change_24h_pct": 163.37,
+        "pool_age_minutes": 1.1571775166666667,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "Lone",
+        "symbol": null,
+        "mint": "2MeF3k9aeo8fZqcpQPutD5P35o14DwxyjameWUdVpump"
+      },
+      "verdict": "CAUTION",
+      "score": 35,
+      "figures": {
+        "price_usd": 1.1330584866887967e-07,
+        "price_change_24h_pct": -78.077,
+        "liquidity_usd": 942.6475,
+        "fdv_usd": 821.5625614,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.9550196333333332
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_1k",
+          "points": 25,
+          "detail": "Liquidity only $943.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 2 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:23.413115+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 1.1330584866887967e-07,
+        "liquidity_usd": 942.6475,
+        "fdv_usd": 821.5625614,
+        "market_cap_usd": null,
+        "price_change_24h_pct": -78.077,
+        "pool_age_minutes": 1.9550196333333332,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "QTC",
+        "symbol": null,
+        "mint": "B1UKakujyzjHE1ydrn8KNj47Sgg3hXPBrqajw5y2pump"
+      },
+      "verdict": "CAUTION",
+      "score": 35,
+      "figures": {
+        "price_usd": 3.1522049542721693e-09,
+        "price_change_24h_pct": -79.508,
+        "liquidity_usd": 779.9848,
+        "fdv_usd": 767.9657994,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.9136760666666668
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_1k",
+          "points": 25,
+          "detail": "Liquidity only $780.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 2 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:22.950635+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 3.1522049542721693e-09,
+        "liquidity_usd": 779.9848,
+        "fdv_usd": 767.9657994,
+        "market_cap_usd": null,
+        "price_change_24h_pct": -79.508,
+        "pool_age_minutes": 1.9136760666666668,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "BRAINROT",
+        "symbol": null,
+        "mint": "BAYoazeaj6XMfeC2QLzLv5AGkA8ma66SMKPJkqXmpump"
+      },
+      "verdict": "CAUTION",
+      "score": 45,
+      "figures": {
+        "price_usd": 3.5521426957411876e-07,
+        "price_change_24h_pct": -80.818,
+        "liquidity_usd": 274.2018,
+        "fdv_usd": 718.5059862,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.32622545
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_1k",
+          "points": 25,
+          "detail": "Liquidity only $274.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 1 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "price_down_80pct_24h",
+          "points": 10,
+          "detail": "Down -80.8% in 24h.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:20.153885+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 3.5521426957411876e-07,
+        "liquidity_usd": 274.2018,
+        "fdv_usd": 718.5059862,
+        "market_cap_usd": null,
+        "price_change_24h_pct": -80.818,
+        "pool_age_minutes": 1.32622545,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "SLY",
+        "symbol": null,
+        "mint": "Aa9F2N6RYjGeYpnV4sjq5nD15TQ5tu6frXqnLyBdpump"
+      },
+      "verdict": "CAUTION",
+      "score": 45,
+      "figures": {
+        "price_usd": 1.941913775755609e-07,
+        "price_change_24h_pct": -89.605,
+        "liquidity_usd": 393.3736,
+        "fdv_usd": 390.0579682,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.5084029666666665
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_1k",
+          "points": 25,
+          "detail": "Liquidity only $393.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 2 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "price_down_80pct_24h",
+          "points": 10,
+          "detail": "Down -89.6% in 24h.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:20.617196+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 1.941913775755609e-07,
+        "liquidity_usd": 393.3736,
+        "fdv_usd": 390.0579682,
+        "market_cap_usd": null,
+        "price_change_24h_pct": -89.605,
+        "pool_age_minutes": 1.5084029666666665,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    },
+    {
+      "token": {
+        "name": "ch",
+        "symbol": null,
+        "mint": "AJxvCwr5BTXbMjkTtqUNhC3rPL7GYHsc3XnMpjf7pump"
+      },
+      "verdict": "CAUTION",
+      "score": 45,
+      "figures": {
+        "price_usd": 1.410375503029932e-07,
+        "price_change_24h_pct": -82.287,
+        "liquidity_usd": 279.0653,
+        "fdv_usd": 664.317499,
+        "market_cap_usd": null,
+        "top10_share_pct": null,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "pool_age_minutes": 1.65716825
+      },
+      "findings": [
+        {
+          "rule": "holders_unverified",
+          "points": 5,
+          "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+          "source": "unverified"
+        },
+        {
+          "rule": "liquidity_under_1k",
+          "points": 25,
+          "detail": "Liquidity only $279.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "pool_younger_than_1h",
+          "points": 5,
+          "detail": "Pool created 2 minutes ago \u2014 unproven.",
+          "source": "coingecko:onchain:new_pools"
+        },
+        {
+          "rule": "price_down_80pct_24h",
+          "points": 10,
+          "detail": "Down -82.3% in 24h.",
+          "source": "coingecko:onchain:new_pools"
+        }
+      ],
+      "sources_used": [
+        "fdv_vs_liquidity",
+        "freeze_authority",
+        "liquidity",
+        "mint_authority",
+        "pool_age",
+        "price_change_24h"
+      ],
+      "sources_missing": [
+        "holder_concentration"
+      ],
+      "generated_at": "2026-12-04T05:58:21.542072+00:00",
+      "attribution": "Data by CoinGecko API",
+      "evidence": {
+        "price_usd": 1.410375503029932e-07,
+        "liquidity_usd": 279.0653,
+        "fdv_usd": 664.317499,
+        "market_cap_usd": null,
+        "price_change_24h_pct": -82.287,
+        "pool_age_minutes": 1.65716825,
+        "mint_authority": null,
+        "freeze_authority": null
+      }
+    }
+  ],
+  "attribution": "Data by CoinGecko API"
+}

@@ -1,0 +1,48 @@
+{
+  "token": {
+    "name": "Bonk",
+    "symbol": "bonk",
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+  },
+  "verdict": "PASS",
+  "score": 5,
+  "figures": {
+    "price_usd": 2.01e-06,
+    "price_change_24h_pct": -3.24037,
+    "liquidity_usd": null,
+    "fdv_usd": 176681252.0,
+    "market_cap_usd": 176681252.0,
+    "top10_share_pct": null,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "pool_age_minutes": null
+  },
+  "findings": [
+    {
+      "rule": "holders_unverified",
+      "points": 5,
+      "detail": "Holder concentration could not be verified (largest-accounts / Token Info unavailable).",
+      "source": "unverified"
+    }
+  ],
+  "sources_used": [
+    "freeze_authority",
+    "mint_authority",
+    "price_change_24h"
+  ],
+  "sources_missing": [
+    "holder_concentration",
+    "liquidity",
+    "pool_age"
+  ],
+  "generated_at": "2026-12-04T05:56:36.801975+00:00",
+  "attribution": "Data by CoinGecko API",
+  "evidence": {
+    "price_usd": 2.01e-06,
+    "price_change_24h_pct": -3.24037,
+    "market_cap_usd": 176681252.0,
+    "fdv_usd": 176681252.0,
+    "mint_authority": null,
+    "freeze_authority": null
+  }
+}
