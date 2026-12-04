@@ -55,7 +55,7 @@ def score_token(evidence: dict) -> RiskReport:
     """
     rep = RiskReport(score=0, verdict="PASS")
 
-    # --- authorities (the two classic rug vectors) ----------------------
+    # --- authorities (the two classic rug vectors) --------------------
     # Three states: live (bad), revoked (good), unverified (unknown — the
     # honest treatment is a small penalty, not a free pass).
     if evidence.get("mint_authority") is not None:
@@ -90,7 +90,7 @@ def score_token(evidence: dict) -> RiskReport:
                 "unverified")
         rep.sources_missing.append("freeze_authority")
 
-    # --- holder concentration -------------------------------------------
+    # --- holder concentration ------------------------------------------
     top10 = evidence.get("top10_share_pct")
     if top10 is not None:
         rep.sources_used.append("holder_concentration")
