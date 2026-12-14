@@ -7,7 +7,7 @@ designed to rug. Nobody can diligence them by hand. RugGuard Scout watches
 the newest Solana pools, runs a transparent risk pipeline on each token, and
 publishes a ranked brief — every number traceable to the data behind it.
 
-> **Demo video (2:30):** https://youtu.be/REPLACE_WITH_UPLOAD_ID
+> **Demo video (2:06):** https://github.com/Aleshaolshop29/rugguard-scout/blob/main/demo/rugguard-demo.mp4
 > *(video file: [`demo/rugguard-demo.mp4`](demo/rugguard-demo.mp4))*
 
 Built for **Long Tail: A Solana Hackathon** (Superteam Earn) — track **AI Agents**,
